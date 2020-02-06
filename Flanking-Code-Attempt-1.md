@@ -28,3 +28,11 @@ private void OnCollisionEnter2D(Collision2D other)
             }
         }
     }
+
+
+And in Battle:         
+        Debug.Log(name + (armyInteract.adjacentArmies > 1));
+        if (armyInteract.adjacentArmies > 1) 
+        { 
+            soldNum -= (int)(dmg * (1.5f)); 
+        }
