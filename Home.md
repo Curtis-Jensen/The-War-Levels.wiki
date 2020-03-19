@@ -1,5 +1,6 @@
 The War Levels Backlog:
 
+GOALS:
 To be a missionary opener to convert, reactivate, or enlighten people.
 
 To strengthen courage and resolve to fight wickedness.
