@@ -1,6 +1,7 @@
 The War Levels Backlog:
 
-A missionary opener to convert, reactivate, or enlighten people.
+To be a missionary opener to convert, reactivate, or enlighten people.
+To strengthen courage and resolve to fight wickedness.
 To be a unique and refreshing strategy experience.
 To be relatively easy for non-strategy people to get involved.
 
