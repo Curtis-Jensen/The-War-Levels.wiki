@@ -29,6 +29,15 @@ USER STORIES:
 * Having water that only slows people down.
 * Having weapon triangles.
 
+AUDIO:
+
+* Fighting sounds
+* Marching sounds
+* Level begin and end sounds?
+* Spear throwing
+* Spear missing
+* Spear hitting
+
 BACKLOG:
 DEBUG:
 * Make pausing be called from the aictp button?
