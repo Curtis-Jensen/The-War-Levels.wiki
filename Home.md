@@ -43,6 +43,11 @@ DEBUG:
 * Make pausing be called from the aictp button?
 * Fully Fix text scaling
 * Unity: Redownload “Multiplayer HLAPI” (Curtis removed for debugging)
+* Larmies are cleaning up the spears?
+* Glitch makes larmy grow bigger when it touches spears.
+* Scrolling end menu also zooms map
+* Larmies and Narmies get to a point that  they are so small that it is hard to see them. You dont know if they are dead or not. Have a minimum size
+* Timer doesn't end until after"END" button is clicked
 
 ARMY MECHANICS:
 * Larger armies do more damage.
@@ -56,6 +61,9 @@ ARMY MECHANICS:
 * Elephant and mammoth tanks (but likely only in Ether)
 * Everyone among the 2060 stripling warriors being wounded suggests that they cycled through troops once they were wounded.
 * Same turn mechanics
+* Pause button as a way to select multiple armies
+* Throwing spear automatically aims at closes larmy
+* Narmies that can throw spears are different from Narmies that fight in close combat
 
 ATTACK COMMAND:
 * The attack command also reminds the troops of what’s important, giving a temporary attack stat buff
