@@ -12,15 +12,8 @@ To be relatively easy for non-strategy people to get involved.
 
 USER STORIES:
 * Make the armies jelly-like so that bigger armies do better against smaller ones, so that it looks better, and so that armies are more maneuverable.
-* As someone who likes to play video games I would like to be able to move the armies.
-* Have multiple armies to move so that there can be input.
-* Duplicate armies
-* Friendly armies don’t fight each other
-* Active army changes based on who is clicked on
-* Active army is highlighted
-* As someone who likes to strategize I would like flanking an enemy to make that army take more damage and to symbolize problem solving.
+
 * Number of troops exponentially increases attack damage.
-* As someone who wants the gravity of the final battle I would like the Lamanites to be infinite.
 * As someone who cares enough to want to do good but not enough to write down my high scores I would like a high score tracker.
 * Brandon Quigley would like short, randomized scripture passages to break up the large amounts of text but to still give meaning.
 * Art and sound effects?
@@ -40,7 +33,6 @@ AUDIO:
 
 BACKLOG:
 DEBUG:
-* Make pausing be called from the aictp button?
 * Fully Fix text scaling
 * Unity: Redownload “Multiplayer HLAPI” (Curtis removed for debugging)
 * Larmies are cleaning up the spears?
@@ -54,15 +46,13 @@ ARMY MECHANICS:
 * Troops disobeying out of fear.
 * Inspiring The hearts of men during battle (and in cities).
 * Men lose morale if their city is destroyed or their wives are slain.
-* Ranged attacks
 * Splitting and combining armies
 * Pride cycle
 * Randomize attack damage slightly
 * Elephant and mammoth tanks (but likely only in Ether)
 * Everyone among the 2060 stripling warriors being wounded suggests that they cycled through troops once they were wounded.
-* Same turn mechanics
-* Pause button as a way to select multiple armies
-* Throwing spear automatically aims at closes larmy
+* Pause button that still allows players to act.
+* Throwing spear automatically aims at closest larmy
 * Narmies that can throw spears are different from Narmies that fight in close combat
 
 ATTACK COMMAND:
@@ -97,7 +87,7 @@ SPIES:
 * Assassination during the night (gives enemy army big debuff and perhaps better morality at the risk of player army recieving big debuff)
 
 LOGISTICAL:
-* Only focus on gameplay, not aesthetics, until the semester is over.
+*July 2021 start working on crowdfunding.
 
 BASES:
 * Simple forts existing for The Nephites’ End.
@@ -114,7 +104,6 @@ OTHER:
 * More people enlist the better the armor and walls are.
 * Ask Alma in Zarahemla every once in a while as to where the enemy is.
 * Lamanites converting to anti-Nephi-Lehies.
-* FTL’s pausing system
 * Local multiplayer
 * Online multiplayer
 * Building better walls
@@ -122,7 +111,7 @@ OTHER:
 * Non-Permadeath mode
 * Archery towers
 * Battle cries on both sides.
-* Counting is an action that takes some time (Alma 3:1)
+* Counting men is an action that takes some time (Alma 3:1)
 * AI co-commanders
 * Horsemen units
 * Blood and gore options
@@ -136,14 +125,13 @@ OTHER:
 * Building cities
 * Building fields
 * Chopping Down forests
-* 230,000 slain at Cumorah
 * Traduzcan en Español (Translate to Spanish)
 * Study Civilization
 * Voice acting
 * Corpses that need to be buried
 * Victory or loss state having morale instead of just numbers
 * Melee weapon triangles (like roshambo with axes, swords, and javelins)
-* Lerp the resizing 
+* Lerp (smooth) the resizing graphics
 * Intrigue
 * Ropes for over walls
 * If money is used look to Alma 11.
