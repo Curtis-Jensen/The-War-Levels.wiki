@@ -54,6 +54,7 @@ ARMY MECHANICS:
 * Pause button that still allows players to act.
 * Throwing spear automatically aims at closest larmy
 * Narmies that can throw spears are different from Narmies that fight in close combat
+* Make turning at a right degree angle not require turning the whole square
 
 ATTACK COMMAND:
 * The attack command also reminds the troops of what’s important, giving a temporary attack stat buff
