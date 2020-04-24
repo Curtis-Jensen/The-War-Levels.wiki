@@ -136,3 +136,5 @@ OTHER:
 * Intrigue
 * Ropes for over walls
 * If money is used look to Alma 11.
+* High ground that gives a damage boost, perception boost, and range boost.
+* Spawn in new Lamanites for The Nephite's End after a certain amount of time.
