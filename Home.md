@@ -89,9 +89,13 @@ SPIES:
 
 LOGISTICAL:
 *July 2021 start working on crowdfunding.
+*High score tracker
 
 BASES:
 * Simple forts existing for The Nephites’ End.
+
+AESTHETICS:
+* Bilboarding Army icons
 
 OTHER:
 * Third person combat.
